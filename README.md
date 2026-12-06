@@ -2,6 +2,8 @@
 
 Plataforma de vagas e serviços com foco em oportunidades **home office**, composta por três subprojetos independentes nesta pasta:
 
+No e-mail tenho um modelo do .env
+
 ```text
 projeto-zircon/
 ├── backend-zircon/   # API REST em Node.js + Express + SQLite (Knex)
